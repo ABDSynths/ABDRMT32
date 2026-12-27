@@ -5,7 +5,10 @@
     "filename": "CM32L_Preset_A.syx",
     "author": "Roland CM-32L v1.02",
     "count": 64,
-    "description": "64 timbres internos Bank A extraidos de cm32l_ctrl_1_02.rom (AcouPiano1, AcouPiano2, AcouPiano3, ElecPiano1...)"
+    "description": "64 timbres internos Bank A extraidos de cm32l_ctrl_1_02.rom (AcouPiano1, AcouPiano2, AcouPiano3, ElecPiano1...)",
+    "sizeBytes": 17024,
+    "sha256": "304b5f21cc22a818b4c78723b5b740f19549196ba026d1389422e01d4e28ef14",
+    "origin": "Roland CM-32L v1.02"
   },
   {
     "id": "cm32l_preset_b",
@@ -13,7 +16,10 @@
     "filename": "CM32L_Preset_B.syx",
     "author": "Roland CM-32L v1.02",
     "count": 64,
-    "description": "64 timbres internos Bank B extraidos de cm32l_ctrl_1_02.rom (Acou Bass1, Acou Bass2, Elec Bass1, Elec Bass2...)"
+    "description": "64 timbres internos Bank B extraidos de cm32l_ctrl_1_02.rom (Acou Bass1, Acou Bass2, Elec Bass1, Elec Bass2...)",
+    "sizeBytes": 17024,
+    "sha256": "92c49d4581fb69069b6c990d15b289f923c2ee255817e1c466bd8c86089a33ee",
+    "origin": "Roland CM-32L v1.02"
   },
   {
     "id": "cm32l_rhythm_sfx",
@@ -21,7 +27,10 @@
     "filename": "CM32L_Rhythm_SFX.syx",
     "author": "Roland CM-32L v1.02",
     "count": 63,
-    "description": "30 baterias LA + 33 efectos de sonido CM-32L (Laughing, Pistol, Starship, Thunder...) (Acou BD, Acou SD, Acou HiTom, AcouMidTom...)"
+    "description": "30 baterias LA + 33 efectos de sonido CM-32L (Laughing, Pistol, Starship, Thunder...) (Acou BD, Acou SD, Acou HiTom, AcouMidTom...)",
+    "sizeBytes": 16758,
+    "sha256": "6cf8e6ae1dc2f26630e5205525ae8ff872eeffe565ccd0b362989a28b1a29b7c",
+    "origin": "Roland CM-32L v1.02"
   },
   {
     "id": "krondor_mt32",
@@ -29,7 +38,10 @@
     "filename": "Krondor_Soundtrack.syx",
     "author": "Sierra / Dynamix",
     "count": 59,
-    "description": "Timbres LA32 personalizados extraidos de SX.OVL (CS RHODES, CS HARPSI, CS AGOGO, CS BRIGHTN...)"
+    "description": "Timbres LA32 personalizados extraidos de SX.OVL (CS RHODES, CS HARPSI, CS AGOGO, CS BRIGHTN...)",
+    "sizeBytes": 15694,
+    "sha256": "8867563fd0837ac3fea8725e2350504dcb47c5c4c8fcab8a05ac097396f2e53d",
+    "origin": "Sierra / Dynamix"
   },
   {
     "id": "lasynth_mt32",
@@ -37,6 +49,9 @@
     "filename": "LASynth_MT32.syx",
     "author": "LA-Synth Archive",
     "count": 8,
-    "description": "Timbres MT-32 extraidos de LASYNTH/MT32BANK.SYX (Slap Bass1, Str Sect 1, Brs Sect 1, Sax 1...)"
+    "description": "Timbres MT-32 extraidos de LASYNTH/MT32BANK.SYX (Slap Bass1, Str Sect 1, Brs Sect 1, Sax 1...)",
+    "sizeBytes": 2128,
+    "sha256": "8cc435f922e551fee43e03ee201e8a27c281e3bdc53c9cadbfd9600f3ebc88c8",
+    "origin": "LA-Synth Archive"
   }
 ]

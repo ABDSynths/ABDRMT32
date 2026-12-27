@@ -1,4 +1,5 @@
 #include "../Source/Plugin/Mt32PluginAdapter.h"
+#include "Testing/BankCheckHelper.h"
 
 #include <cmath>
 #include <cstdio>
@@ -23,9 +24,10 @@ int main()
 
     plugin.prepare(48000.0, 256);
 
-    const std::string bankPath = ABDRMT32_TEST_BANK_PATH;
-    check(std::filesystem::exists(bankPath), "Roland_CM32L_V102.abdbank exists");
-    check(plugin.mountBankFromFile(bankPath) && plugin.isBankMounted(), "Mounts Roland_CM32L_V102.abdbank");
+    const std::string bankPath = abd::testing::resolveWorkspaceBankPath("ABDRMT32", "Roland_CM32L_V102.abdbank", ABDRMT32_TEST_BANK_PATH);
+    check(abd::testing::requireBankFile(bankPath, "abdrmt32", "ABDRMT32", "Roland_CM32L_V102.abdbank", false),
+          "Roland_CM32L_V102.abdbank exists");
+    check(!bankPath.empty() && plugin.mountBankFromFile(bankPath) && plugin.isBankMounted(), "Mounts Roland_CM32L_V102.abdbank");
     check(plugin.mountedWaveCount() >= 128u, "Mounted >= 128 CM-32L PCM waves");
     std::printf("[INFO] Mounted wave count: %zu\n", plugin.mountedWaveCount());
 
