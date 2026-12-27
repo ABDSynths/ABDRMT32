@@ -20,3 +20,14 @@ start.bat
 :: Tests de cumplimiento de estándares
 pnpm --filter abdrmt32 test
 ```
+
+## Paso 0 — SDKs y Bancos (`WORKING FOLDER`)
+
+1. En un clon limpio de `ABDShared`, poblar los 7 SDKs fijados:
+   ```bash
+   node ../ABDShared/Scripts/ci/bootstrap_ci_workspace.mjs --skip-workspace
+   ```
+2. Hidratar bancos en `WORKING FOLDER`:
+   ```bash
+   node ../ABDShared/Scripts/abd-tools.mjs banks:hydrate --product abdrmt32
+   ```

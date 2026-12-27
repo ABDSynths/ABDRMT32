@@ -75,8 +75,9 @@ bool Abdrmt32PluginEngine::bootstrapWorkspaceAndMountBank()
     if (const char* envPath = std::getenv("ABDRMT32_BANK_PATH"))
         if (*envPath && std::filesystem::exists(envPath) && mountBankFromFile(envPath)) return true;
     static constexpr const char* kDevFallbacks[] = {
-        "D:/desarrollos/ABDSynths/WORKING FOLDER/ABDSynths/ABDRMT32/Banks/Factory/Roland_CM32L_V102.abdbank",
-        "D:/desarrollos/ABDSynths/ABDMCX0X/WebUI/dist/banks/PENDING/Roland_CM32L_V102.abdbank",
+        "FactoryBanks/ABDRMT32/Roland_CM32L_V102.abdbank",
+        "Roland_CM32L_V102.abdbank",
+        "../Roland_CM32L_V102.abdbank",
     };
     for (const char* p : kDevFallbacks)
         if (std::filesystem::exists(p) && mountBankFromFile(p)) return true;
