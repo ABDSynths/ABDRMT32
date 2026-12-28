@@ -3,6 +3,6 @@
   "productId": "abdrmt32",
   "wasmFile": "WebUI/src/wasm/abdrmt32_dsp.wasm",
   "wasmSha256": "a5130170bef0d56c5e53e54c9afb2379354ef95452179c3a41a1208aeaab7b5a",
-  "dspSourcesSha256": "b639a3f8705912429603a313bce02ba6e38a34a955a5821e4f5e20e3530c34e7",
-  "sharedCommit": "4f84173b"
+  "dspSourcesSha256": "83db9d939d9465fd8ad33b22db377090520c82a23b53c3387316a8f90a0b5648",
+  "sharedCommit": "0a059c13"
 }
