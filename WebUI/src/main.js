@@ -23,7 +23,7 @@ export function mountStandaloneMt32(rootEl, options = {}) {
     parameters: PARAMETERS_SPEC.parameters,
     i18n,
     maxVoices: 32,
-    aboutRepo: 'ajabadia/ABDRMT32',
+    aboutRepo: 'ABDSynths/ABDRMT32',
     aboutVersion: '0.1.0',
     aboutImageSrc: './assets/models/roland-cm32.webp',
     keyboardSpecs: {
